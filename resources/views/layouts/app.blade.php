@@ -32,7 +32,7 @@
                 <a href="/loja" class="text-sm font-semibold hover:text-pool-blue transition-colors">Loja</a>
                 <a href="/sobre" class="text-sm font-semibold hover:text-pool-blue transition-colors">Sobre Nós</a>
                 <a href="/galeria" class="text-sm font-semibold hover:text-pool-blue transition-colors">Galeria</a>
-                <a href="/contactos" class="bg-pool-blue text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition-all shadow-lg hover:shadow-pool-blue/30">Pedir Orçamento</a>
+                <a href="https://wa.me/2449XXXXXXXX?text=Olá,%20gostaria%20de%20pedir%20um%20orçamento." target="_blank" class="bg-pool-blue text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition-all shadow-lg hover:shadow-pool-blue/30">Pedir Orçamento</a>
             </nav>
             
             <button class="md:hidden text-gray-600">

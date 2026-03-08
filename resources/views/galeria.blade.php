@@ -119,7 +119,7 @@
 <section class="py-24 bg-pool-blue text-white overflow-hidden relative">
     <div class="container mx-auto px-4 text-center relative z-10">
         <h2 class="text-3xl md:text-5xl font-bold font-heading mb-8">Quer uma Piscina assim no seu Lar?</h2>
-        <a href="/contactos" class="bg-pool-orange hover:bg-orange-600 text-white px-12 py-5 rounded-full font-bold text-lg transition-all shadow-2xl hover:scale-105 inline-block">Fazer Orçamento Grátis</a>
+        <a href="https://wa.me/2449XXXXXXXX?text=Olá,%20vi%20a%20vossa%20galeria%20e%20gostaria%20de%20um%20orçamento." target="_blank" class="bg-pool-orange hover:bg-orange-600 text-white px-12 py-5 rounded-full font-bold text-lg transition-all shadow-2xl hover:scale-105 inline-block">Fazer Orçamento Grátis</a>
     </div>
 </section>
 @endsection

@@ -18,7 +18,7 @@
                 Da fundação ao primeiro mergulho. Qualidade impecável, manutenção profissional e os melhores materiais para a sua piscina em Angola.
             </p>
             <div class="flex flex-wrap gap-4 pt-4">
-                <a href="/servicos" class="bg-pool-blue hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold transition-all shadow-xl hover:shadow-pool-blue/40">Nossos Serviços</a>
+                <a href="https://wa.me/2449XXXXXXXX?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20vossos%20serviços." target="_blank" class="bg-pool-blue hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold transition-all shadow-xl hover:shadow-pool-blue/40">Pedir Orçamento</a>
                 <a href="/loja" class="bg-white hover:bg-gray-100 text-pool-blue px-8 py-4 rounded-full font-bold transition-all">Ver Loja</a>
             </div>
         </div>
